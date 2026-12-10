@@ -1,7 +1,7 @@
-
-
+import CartaoPrato from './components/CartaoPrato';
 import Etiqueta from './components/Etiqueta';
 import Preco from './components/Preco';
+import { pratos } from './data/pratos';
 
 export default function App() {
   return (
@@ -12,6 +12,12 @@ export default function App() {
         <Etiqueta texto="Normal" variante="Normal" />
         <Etiqueta texto="Aviso" variante="Aviso" />
       </div>
+
+<br />
+      <CartaoPrato prato={pratos[0]}/>
+      
     </main>
+
+
   );
 }
